@@ -1,0 +1,6 @@
+{
+    "vscode_custom_css.imports": [
+        "file:///C:/Users/cardo/.vscode/vscode_style/vscode_style.css"
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+}

@@ -1,0 +1,282 @@
+* {
+    box-sizing: border-box;
+}
+
+h1 {
+    color: white;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #00137c;
+    padding-bottom: 10px;
+}
+
+p {
+    color: white;
+    font-size: 18px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #000;
+    color: #7982d3;
+    min-height: 100vh;
+    padding: 50px;
+    /* border:8px solid red; */
+    /* margin: 0;
+    padding: 50px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #000;
+    color: #7982d3;
+    min-height: 100vh; */
+}
+
+
+/* Container Principal */
+
+#principal {
+    width:1200px;
+    max-width: 100%;
+    margin: auto;
+}
+
+
+/* Topo */
+
+#topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* gap: 30px; */
+}
+
+/* MENU */
+
+#menutopo {
+    display: flex;
+    gap: 20px;
+    font-size: 22px;
+    align-items:center;
+}
+
+#menutopo a {
+    color: #002cbd;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 10px;
+}
+
+#menutopo a:hover {
+    color: white;
+    background: #00137c;
+}
+
+#alinhamentotexto{
+    max-width:1000px;
+    margin:30px auto;
+    background:#0d0d0d;
+    padding: 30px;
+    border: 2px solid #00137c;
+    box-shadow:0 0 15px rgba(0,19,124,.3)
+}
+
+
+
+
+/* LOGO */
+
+.logo {
+    width: 180px;
+    margin-bottom:15px;
+}
+
+
+/* =========================
+   LINHA DO TOPO
+========================= */
+
+.linha {
+    border:none;
+    height:3px;
+    background: #00137c;
+    margin: 25px 0;
+}
+
+
+/* Area Principal */
+
+#area-principal {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+/* Posts */
+
+#area-postagens {
+    flex: 1;
+    min-width: 0;
+}
+
+.postagem {
+    background: #0d0d0d;
+    border: 2px solid #00137c;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 15px rgba(0, 19, 124, 0.3);
+}
+
+.imagem-post{
+    width: 100%;
+    max-width: 620px;
+    height: auto;
+    display: block;
+    margin: 0 auto 25px;
+}
+
+/* TÍTULO DO POST */
+
+.postagem h2 {
+    color: white;
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 20px;
+
+    border-bottom: 2px solid #00137c;
+    padding-bottom: 10px;
+}
+
+
+/* IMAGEM */
+
+.imagem-post {
+    width: 100%;
+    max-width: 620px;
+    height: auto;
+    display: block;
+    margin: 0 auto 25px;
+}
+
+
+/* TEXTO */
+
+.postagem p {
+    font-size: 18px;
+    line-height: 1.7;
+    font-weight: normal;
+    text-align: justify;
+    color: white;
+}
+
+
+/* LINK DO POST */
+
+.link-post {
+    display: inline-block;
+    margin-top: 10px;
+
+    color: #4b6cff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+
+.link-post:hover {
+    color: white;
+    background: #00137c;
+}
+
+
+/* Barra Lateral */
+
+#area-lateral {
+    width: 260px;
+    flex-shrink: 0;
+    
+}
+
+
+.conteudo-lateral {
+    background: #0d0d0d;
+    border: 2px solid #00137c;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0, 19, 124, 0.3);
+}
+
+
+/* TÍTULO LATERAL */
+
+.conteudo-lateral h3 {
+    color: white;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 15px;
+
+    border-bottom: 1px solid #00137c;
+    padding-bottom: 10px;
+}
+
+
+/* POSTAGEM LATERAL */
+
+.postagem-lateral {
+    padding: 5px;
+}
+
+
+/* TEXTO LATERAL */
+
+.texto-lateral {
+    color: white;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+
+/* LINKS LATERAIS */
+
+.postagem-lateral a {
+    color: #4b6cff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.postagem-lateral a:hover {
+    color: white;
+}
+
+
+/* Responsividade */
+
+@media (max-width: 800px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    #topo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #menutopo {
+        justify-content: center;
+    }
+
+    #area-principal {
+        flex-direction: column;
+    }
+
+    #area-postagens {
+        width: 100%;
+    }
+
+    #area-lateral {
+        width: 100%;
+    }
+
+}

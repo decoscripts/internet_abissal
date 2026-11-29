@@ -1,0 +1,118 @@
+#principal{
+    width:1100px;
+    margin: auto;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #000000 0%, #000000 50%, #000000 100%);
+    color: #7982d3;
+    min-height: 100vh;
+    padding: 50px;
+    /* border:8px solid red; */
+}
+
+#principal{
+    width: 1000px;
+    max-width: 100%;
+    margin: auto;
+}
+
+/* cabeçalho */
+
+.linha{
+    border:none;
+    height:3px;
+    background: #00137c;
+    margin: 25px 0;
+}
+
+.botao{  /* botao voltar */
+    background-color: #00137c;
+    color:white;
+    padding:5px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 20px;
+    transition: .3px;
+}
+
+.botao:houver{
+    color: white;
+    background: #00137c;
+}
+
+/* conteudo */
+.conteudo{
+    width: 100%;
+}
+
+.topico{
+    background: #0d0d0d;
+    border: 2px solid #00137c;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 15px rgba(0, 19, 124, 0.3);
+}
+
+h1{
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    color: white;
+    font-size: 30px;
+    border-bottom: 1px solid #00137c;
+}
+
+.topico h3 {
+    margin-top: 30px;
+    color: #7982d3;
+    font-size: 23px;
+}
+
+.topico strong{
+    font-size: 20px;
+    color: white;
+}
+
+/* textos */
+
+p{
+    color: white;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+    margin: 0 0 20px;
+}
+
+
+
+
+/* imagens */
+
+.imagem-conteudo{
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+    border: 2px solid #00137c;
+}
+
+/* listas */
+
+.topico ul{
+    color: white;
+    font-size: 18px;
+    line-height: 1.8;
+    padding-left: 30px;
+}
+
+.topico li{
+    margin-bottom: 8px;
+}
+
+.topico strong{
+    color: #4b6cff;
+    font-size: 20px;
+}
